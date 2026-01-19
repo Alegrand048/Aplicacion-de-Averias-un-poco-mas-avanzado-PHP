@@ -1,0 +1,53 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #f8fafc, #e2e8f0);
+  margin: auto;
+  padding: 30px;
+  color: #111827;
+  min-height: 100vh;
+}
+
+.tabla-datos {
+  max-width: 700px;
+  margin: auto;
+  border-collapse: collapse;
+  width: 100%;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.tabla-datos th, .tabla-datos td {
+  border: 1px solid #e5e7eb;
+  padding: 12px;
+  text-align: left;
+}
+
+.tabla-datos th {
+  background-color: #000000;
+  color: white;
+}
+
+.tabla-datos td {
+  background-color: #ffffff;
+}
+
+.mensaje {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #0f5132;            
+  background: #d1e7dd;       
+  padding: 10px 12px;
+  border-radius: 6px;
+}
+
+.error {
+  text-align: center;
+  color: #ffffff;            
+  background: #000000;       
+  font-size: 18px;
+  margin-bottom: 10px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #fecdd3;
+  box-shadow: 0 6px 18px rgba(244, 114, 182, 0.18);
+}

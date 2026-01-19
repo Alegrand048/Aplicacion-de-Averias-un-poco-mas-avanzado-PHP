@@ -1,0 +1,18 @@
+Usuario: Alejandro Betanzos
+Email: abetanzos03@gmail.com
+Telefono: 34567890
+Dispositivo: portatil
+Modelo: Movil de segunda mano
+Identificador: 9997366443
+Prioridad: Media
+Detalle del Problema: erscrdgvf.lkmjnhbgvfcdxscvfbgnhjm,kl
+FIN_DE_REGISTRO
+Usuario: admin
+Email: abetanzos03@gmail.com
+Telefono: 12341343151
+Dispositivo: portatil
+Modelo: Movil de segunda mano
+Identificador: sadasdad
+Prioridad: Baja
+Detalle del Problema: trdtvgysdbgysdbgysdbgysbgysbgysgy
+FIN_DE_REGISTRO

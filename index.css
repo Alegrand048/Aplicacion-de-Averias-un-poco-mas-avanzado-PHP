@@ -1,0 +1,135 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(160deg, #0f172a 0%, #1e293b 45%, #0f172a 100%);
+  margin: 0;
+  padding: 0;
+  color: #e2e8f0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: rgba(15, 23, 42, 0.92);
+  color: #f8fafc;
+  padding: 32px 20px 28px 20px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.65);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top right, rgba(34, 197, 94, 0.35), transparent 55%);
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+header img {
+  width: 110px;
+  height: auto;
+  margin-bottom: 12px;
+  max-height: 80px;
+  filter: drop-shadow(0 12px 10px rgba(15, 23, 42, 0.55));
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: 1px;
+  position: relative;
+  z-index: 1;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px 100px 20px;
+  gap: 30px;
+}
+
+.destacado {
+  max-width: 540px;
+  margin: 0 auto;
+  font-size: 20px;
+  color: #cbd5f5;
+  line-height: 1.6;
+  text-align: center;
+  position: relative;
+}
+
+.destacado::before {
+  content: "“";
+  position: absolute;
+  left: -20px;
+  top: -10px;
+  font-size: 40px;
+  color: rgba(94, 234, 212, 0.4);
+}
+
+.destacado::after {
+  content: "”";
+  position: absolute;
+  right: -20px;
+  bottom: -20px;
+  font-size: 40px;
+  color: rgba(94, 234, 212, 0.4);
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 220px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  padding: 16px 32px;
+  text-decoration: none;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: 600;
+  box-shadow: 0 18px 38px rgba(34, 197, 94, 0.35);
+  transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+}
+
+.boton::after {
+  content: "→";
+  font-weight: bold;
+  transition: transform .18s ease;
+}
+
+.boton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 24px 44px rgba(34, 197, 94, 0.4);
+  filter: brightness(1.05);
+}
+
+.boton:hover::after {
+  transform: translateX(4px);
+}
+
+.boton:active {
+  transform: translateY(0);
+}
+
+footer {
+  background: rgba(15, 23, 42, 0.92);
+  color: #cbd5f5;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 -12px 34px rgba(15, 23, 42, 0.7);
+}
